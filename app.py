@@ -55,7 +55,7 @@ def load_pytorch_model():
 @st.cache_resource
 def load_tensorflow_model():
     import tensorflow as tf
-    path = "KhadidiatouBOP.keras"
+    path = "KhadidiatouBOP_model.keras"
     if not os.path.exists(path):
         st.error(f"Fichier introuvable : {path}")
         return None
